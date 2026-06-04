@@ -13,8 +13,6 @@ obj/
 *.tsbuildinfo
 next-env.d.ts
 
-# Turbo
-.turbo/
 
 # Testing
 coverage/
@@ -28,8 +26,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # Env files (do not commit sensitive data)
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -46,7 +42,6 @@ ehthumbs.db
 Thumbs.db
 
 # IDEs and Editors
-.vscode/
 !.vscode/extensions.json
 !.vscode/settings.json
 !.vscode/launch.json
@@ -56,6 +51,10 @@ Thumbs.db
 *.sublime-project
 *.sublime-workspace
 
+# PWA generated files
+apps/web/public/sw.js
+apps/web/public/workbox-*.js
+
 # Vercel
 .vercel
 
@@ -63,3 +62,4 @@ Thumbs.db
 # If prisma is used, common to ignore the local sqlite db or env
 *.db
 *.db-journal
+config.bat
